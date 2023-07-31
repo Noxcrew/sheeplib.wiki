@@ -1,1 +1,1 @@
-Welcome to the sheeplib wiki!
+Welcome to the SheepLib wiki!
